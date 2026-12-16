@@ -1,29 +1,269 @@
-
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
-<meta charset="UTF-8">
-<title>Minha Página </title>
-<link rel="stylesheet" href="estilo.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça o universo de Zootopia, seus personagens, regiões e curiosidades.">
+    <title>Zootopia | Uma Cidade de Possibilidades</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<h1>Olá, mundo!</h1>
-<h2>nossos nomes são lourdes e jayane</h2>
+<header class="topo">
+    <a href="#inicio" class="logo">🌆 ZOOTOPIA</a>
 
-<p>Somos alunas do IFRN, do curso de Informática, turma 1V, do campus Ceará-Mirim. Estamos aprendendo a criar sites e este é o nosso primeiro site publicado na internet.</p>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#historia">História</a>
+        <a href="#personagens">Personagens</a>
+        <a href="#cidade">A cidade</a>
+        <a href="#curiosidades">Curiosidades</a>
+    </nav>
+</header>
 
-<p>o nosso hobye atual é a área de Informática.Gostamos de mexer no compultador, aprender a criar
-    sites e descobrir como as coisas funcionam
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLEKUAg6ju58xBJEK2PxQGW124CFOcoOYmp97Fr_lSBg&s=10" 
-alt="Informática">
+<main>
 
-<foter>
- <p>desenvolvido por:Jayane Andrade e Maria de lourdes</p>
- <p>matricula:20261174010043/20261174010070</p>
-</foter>
+<!-- CAPA -->
+<section class="hero" id="inicio">
+    <div class="hero-texto">
+        <span class="etiqueta">DISNEY • ANIMAÇÃO • AVENTURA</span>
 
+        <h1>Bem-vindos à cidade onde qualquer um pode ser o que quiser!</h1>
 
-<script src="script.js"></script>
+        <p>
+            Uma cidade extraordinária, cheia de cores, culturas,
+            animais e grandes aventuras. Conheça o mundo de
+            Zootopia e descubra tudo sobre essa incrível animação.
+        </p>
+
+        <a href="#historia" class="botao">Explorar Zootopia →</a>
+    </div>
+
+    <div class="hero-imagem">
+        <img src="capa.jpg" alt="Imagem de Zootopia">
+    </div>
+</section>
+
+<!-- APRESENTAÇÃO -->
+<section class="apresentacao">
+    <span class="etiqueta">UM UNIVERSO ESPECIAL</span>
+    <h2>Uma cidade, muitas histórias!</h2>
+
+    <p>
+        Zootopia é uma cidade habitada por mamíferos de
+        diferentes espécies. Nesse lugar, animais grandes
+        e pequenos compartilham espaços, trabalham,
+        estudam e constroem suas próprias histórias.
+    </p>
+</section>
+
+<!-- HISTÓRIA -->
+<section class="secao" id="historia">
+    <div class="texto-secao">
+        <span class="etiqueta">CONHEÇA O FILME</span>
+        <h2>A história de Zootopia</h2>
+
+        <p>
+            Lançado em 2016, Zootopia acompanha Judy Hopps,
+            uma coelha que sonha em se tornar policial.
+            Mesmo enfrentando dificuldades e preconceitos,
+            ela consegue realizar seu objetivo e trabalhar
+            na grande cidade.
+        </p>
+
+        <p>
+            Ao chegar à polícia, Judy recebe um desafio:
+            investigar o desaparecimento de alguns animais.
+            Durante essa missão, ela conhece Nick Wilde,
+            uma raposa esperta que acaba se tornando seu parceiro.
+        </p>
+
+        <p>
+            Juntos, eles descobrem acontecimentos misteriosos
+            e precisam trabalhar em equipe para solucionar
+            o caso e proteger os habitantes da cidade.
+        </p>
+    </div>
+
+    <div class="imagem-secao">
+        <img src="historia.jpg" alt="Cena de Zootopia">
+    </div>
+</section>
+
+<!-- PERSONAGENS -->
+<section class="secao personagens" id="personagens">
+    <span class="etiqueta">CONHEÇA OS PROTAGONISTAS</span>
+    <h2>Personagens principais</h2>
+
+    <p class="introducao">
+        Cada personagem possui características e personalidades
+        diferentes que tornam a história ainda mais interessante.
+    </p>
+
+    <div class="grade-personagens">
+
+        <article class="card">
+            <img src="judy.jpg" alt="Judy Hopps">
+            <div class="card-texto">
+                <span>🐰 A COELHA POLICIAL</span>
+                <h3>Judy Hopps</h3>
+                <p>
+                    Determinada, corajosa e otimista.
+                    Judy acredita que todos podem realizar
+                    seus sonhos, independentemente das dificuldades.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="nick.jpg" alt="Nick Wilde">
+            <div class="card-texto">
+                <span>🦊 A RAPOSA ESPERTA</span>
+                <h3>Nick Wilde</h3>
+                <p>
+                    Inteligente, divertido e observador.
+                    Nick aprende a confiar nos outros e
+                    se torna um grande parceiro de Judy.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="bogo.jpg" alt="Chefe Bogo">
+            <div class="card-texto">
+                <span>🐃 O CHEFE DA POLÍCIA</span>
+                <h3>Chefe Bogo</h3>
+                <p>
+                    É o responsável pelo departamento
+                    de polícia e exige dedicação de sua equipe.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="flash.jpg" alt="Flash">
+            <div class="card-texto">
+                <span>🦥 O BICHO-PREGUIÇA</span>
+                <h3>Flash</h3>
+                <p>
+                    Conhecido por sua maneira muito lenta
+                    de realizar suas atividades, ele
+                    proporciona momentos divertidos.
+                </p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- REGIÕES -->
+<section class="secao cidade" id="cidade">
+    <span class="etiqueta">EXPLORE O MAPA</span>
+    <h2>Conheça as regiões de Zootopia</h2>
+
+    <p>
+        A cidade possui ambientes diferentes, planejados
+        para abrigar animais com características e necessidades
+        variadas.
+    </p>
+
+    <div class="grade-regioes">
+
+        <article class="regiao tundra">
+            <h3>❄️ Praça do Saara</h3>
+            <p>Uma região de clima quente e paisagens desérticas.</p>
+        </article>
+
+        <article class="regiao floresta">
+            <h3>🌳 Floresta Tropical</h3>
+            <p>Uma área verde, úmida e cheia de vegetação.</p>
+        </article>
+
+        <article class="regiao gelo">
+            <h3>🏔️ Tundratown</h3>
+            <p>Uma região fria, com neve e temperaturas baixas.</p>
+        </article>
+
+        <article class="regiao centro">
+            <h3>🏙️ Centro da Cidade</h3>
+            <p>Uma área movimentada, com prédios e comércio.</p>
+        </article>
+
+    </div>
+</section>
+
+<!-- CURIOSIDADES -->
+<section class="secao curiosidades" id="curiosidades">
+    <span class="etiqueta">VOCÊ SABIA?</span>
+    <h2>Curiosidades sobre o filme</h2>
+
+    <div class="lista-curiosidades">
+        <div class="curiosidade">
+            <span>🎬</span>
+            <p>O primeiro filme foi lançado em 2016.</p>
+        </div>
+
+        <div class="curiosidade">
+            <span>🐰</span>
+            <p>Judy Hopps é uma coelha que realiza o sonho de ser policial.</p>
+        </div>
+
+        <div class="curiosidade">
+            <span>🌎</span>
+            <p>A cidade foi criada para representar diferentes ambientes e espécies.</p>
+        </div>
+
+        <div class="curiosidade">
+            <span>🎥</span>
+            <p>A animação foi produzida pelos estúdios Walt Disney Animation Studios.</p>
+        </div>
+
+        <div class="curiosidade">
+            <span>⭐</span>
+            <p>O filme recebeu o Oscar de Melhor Animação em 2017.</p>
+        </div>
+    </div>
+</section>
+
+<!-- MENSAGEM -->
+<section class="mensagem">
+    <span class="etiqueta">UMA LIÇÃO PARA A VIDA</span>
+    <h2>O que Zootopia nos ensina?</h2>
+
+    <p>
+        O filme apresenta importantes reflexões sobre respeito,
+        amizade, igualdade e preconceito. Ele mostra que as
+        diferenças não devem ser motivos para excluir ninguém.
+        Também destaca a importância de acreditar nos sonhos,
+        enfrentar desafios e trabalhar em equipe.
+    </p>
+
+    <h3>“Qualquer um pode ser o que quiser!”</h3>
+</section>
+
+<!-- GALERIA -->
+<section class="secao galeria">
+    <span class="etiqueta">MOMENTOS ESPECIAIS</span>
+    <h2>Galeria de Zootopia</h2>
+
+    <div class="grade-galeria">
+        <img src="galeria1.jpg" alt="Imagem de Zootopia 1">
+        <img src="galeria2.jpg" alt="Imagem de Zootopia 2">
+        <img src="galeria3.jpg" alt="Imagem de Zootopia 3">
+    </div>
+</section>
+
+</main>
+
+<!-- RODAPÉ -->
+<footer>
+    <h2>🌆 ZOOTOPIA</h2>
+    <p>Uma cidade de possibilidades e grandes aventuras.</p>
+    <p>Projeto desenvolvido para fins educacionais.</p>
+    <p>2026 | Site de Informática</p>
+    <a href="#inicio">Voltar ao início ↑</a>
+</footer>
+
 </body>
 </html>
